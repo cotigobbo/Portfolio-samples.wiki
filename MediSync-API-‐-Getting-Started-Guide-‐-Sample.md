@@ -1,3 +1,5 @@
+_This is a simulated contractor brief I completed to demonstrate API documentation skills. The intended audience is backend developers with REST APIs experience but no FHIR background. The intent of this guide is to take developers from zero to a working API call. This is not intended to be a full reference document._
+
 MediSync is a health data interoperability platform that allows healthcare applications to read and write patient records, appointments, and clinical notes. It follows the FHIR R4 standard for data structures, wrapped in a simplified REST API so you don't need prior FHIR experience to get started.
 By the end of this guide, you will have authenticated with the MediSync API, retrieved a patient record, and created an appointment. All requests and responses use JSON.
 
